@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plus Two Mathematics</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#7E7E62">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        /* --- FONT REGISTRATION --- */
+        @font-face { font-family: 'PlusTwoFont'; src: url('Plustwo.ttf'); }
+        @font-face { font-family: 'SubjectFont'; src: url('Subject.ttf'); }
+        @font-face { font-family: 'CaptionFont'; src: url('Caption.ttf'); }
+        @font-face { font-family: 'ChapterNoFont'; src: url('Chapterno.ttf'); }
+        @font-face { font-family: 'ChapterNameFont'; src: url('Chapter.ttf'); }
+        @font-face { font-family: 'ButtonFont'; src: url('Font.ttf'); }
+
+        /* --- GLOBAL STYLES --- */
+        body {
+            background-color: #ffffff;
+            color: #2c2c2c;
+            margin: 0 auto;
+            padding: 40px 25px;
+            max-width: 600px;
+            -webkit-font-smoothing: antialiased;
+            text-align: left;
+        }
+
+        /* --- HEADER SECTION --- */
+        .plus-two-link {
+            text-decoration: none;
+            display: inline-block;
+            outline: none; 
+            -webkit-tap-highlight-color: transparent;
+            transition: transform 0.1s ease;
+        }
+
+        .plus-two-link:active {
+            transform: scale(0.95);
+        }
+
+        .plus-two {
+            font-family: 'PlusTwoFont', sans-serif;
+            color: #7E7E62;
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: 'SubjectFont', sans-serif;
+            font-size: 3rem;
+            margin: 10px 0;
+            line-height: 1.1;
+            color: #222;
+        }
+
+        .tagline {
+            font-family: 'CaptionFont', sans-serif;
+            font-size: 1.15rem;
+            margin: 15px 0 0 0;
+            color: #333;
+        }
+
+        /* --- SOCIAL ICONS SECTION --- */
+        .social-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 10px 0;
+        }
+
+        .social-icon {
+            background-color: #7E7E62;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .social-icon:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .social-icon:active {
+            transform: scale(0.92);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- CENTERED DIVIDER --- */
+        .wp-divider {
+            border: 0;
+            height: 2px;
+            background-color: #92593B; 
+            width: 85px;
+            margin: 20px auto; 
+        }
+
+        /* --- CHAPTER LABELS --- */
+        .chapter-label {
+            font-family: 'ChapterNoFont', sans-serif;
+            font-size: 1.08rem;
+            margin-bottom: 10px;
+            display: block;
+            color: #333;
+        }
+
+        .chapter-label strong {
+            font-family: 'ChapterNameFont', sans-serif;
+            font-weight: normal;
+        }
+
+        /* --- BUTTONS --- */
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 0;
+        }
+
+        .btn {
+            background-color: #7E7E62;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-family: 'ButtonFont', sans-serif;
+            font-size: 1.1rem;
+            width: fit-content;
+            display: inline-block;
+            text-align: center;
+            transition: transform 0.1s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .btn:active {
+            transform: scale(0.96);
+        }
+
+        /* --- FOOTER (Sticks to browser default serif to match Chemistry) --- */
+        .footer {
+            font-family: serif; 
+            font-size: 1.2rem;
+            margin-top: 20px;
+            padding-bottom: 40px;
+            text-align: center;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="http://www.instagram.com/unfav.mibssm" class="plus-two-link">
+        <div class="plus-two">PLUS TWO</div>
+    </a>
+    
+    <h1>Mathematics</h1>
+    <p class="tagline">One wrong sign… and your whole future collapses. ➕➖💀</p>
+
+    <hr class="wp-divider">
+
+    <div class="social-container">
+        <a href="http://www.instagram.com/unfav.mibssm" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/@unfav.mibssm" class="social-icon"><i class="fab fa-youtube"></i></a>
+        <a href="https://t.me/Mibu_Techy" class="social-icon"><i class="fab fa-telegram"></i></a>
+        <a href="https://www.snapchat.com/add/unfav.mibssm" class="social-icon"><i class="fab fa-snapchat"></i></a>
+        <a href="https://github.com/unfav-mibssm" class="social-icon"><i class="fab fa-github"></i></a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 1 – <strong>RELATIONS AND FUNCTIONS</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/61fM7enr9hQ" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/uV8c_4yx9mo" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 2 – <strong>INVERSE TRIGONOMETRIC FUNCTIONS</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/6zjAt4rFcSQ" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/_ewDQBP6F8o" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 3 – <strong>MATRICES</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/en9YUO2rGKM" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/b0gys50xhck" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 4 – <strong>DETERMINANTS</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/M06y7AWFweU" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/Mz8_T-oWAIM" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 5 – <strong>CONTINUITY AND DIFFERENTIABILITY</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/2BvdAXvwt78" class="btn">Exam Winner Oneshot</a>
+        <a href="https://youtu.be/XNJlo2qgNYA" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 6 – <strong>APPLICATION OF DERIVATIVES</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/Vqdy8q6Oz18" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/1VfTAzIqlts" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 7 – <strong>INTEGRALS</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/n-Y-_bzs3EI" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/gtoRxQKN7pA" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 8 – <strong>APPLICATION OF INTEGRALS</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/i3MkZZKWAd4" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/OMMwtELYgVU" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 9 – <strong>DIFFERENTIAL EQUATIONS</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/M--tC0adlyI" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/3lPRp7H6MpE" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 10 – <strong>VECTOR ALGEBRA</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/pP-ZIne7aCU" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/yeCMmDbStEQ" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 11 – <strong>THREE-DIMENSIONAL GEOMETRY</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/CcMeElfsAw0" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/-usTNIqJhsk" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 12 – <strong>LINEAR PROGRAMMING</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/YxYW6oebqic" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/FQoVs2hJojA" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <span class="chapter-label">Chapter 13 – <strong>PROBABILITY</strong></span>
+    <div class="btn-container">
+        <a href="https://www.youtube.com/live/dYSusnlRSUs" class="btn">Exam Winner Oneshot</a>
+        <a href="https://www.youtube.com/live/KoL-upN8CYw" class="btn">Xylem Oneshot</a>
+    </div>
+
+    <hr class="wp-divider">
+
+    <p class="footer">That’s it.</p>
+
+    <script>
+        if ('service-worker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./service-worker.js');
+            });
+        }
+    </script>
+
+</body>
+</html>
